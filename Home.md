@@ -3,10 +3,10 @@
 
  ##  О проекте 
  ##  Участники
- * Шелест Данилыч
+ * Шелест Данила
  * Маслобоев Владислав 
- * Тимофей Хрюхрюков
- * Матвей Сорокин
+ * Ледяев Тимофей
+ * Сорокин Матвей
 ##  Задачи проекта 
 ***
 
@@ -17,6 +17,6 @@
 Когда как 
 ##  Docker
 ***
-## Use Case
-https://github.com/MasloboevVladislav/proekt_MPU/wiki/UseCase-Диаграмма
+
+## [Use Case Диаграмма](https://github.com/MasloboevVladislav/proekt_MPU/wiki/UseCase-Диаграмма)
 ## Git Structur
