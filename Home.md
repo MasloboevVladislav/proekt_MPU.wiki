@@ -19,4 +19,4 @@
 ***
 
 ## [Use Case Диаграмма](https://github.com/MasloboevVladislav/proekt_MPU/wiki/UseCase-Диаграмма)
-## Git Structur
+## [Git Structur](https://github.com/MasloboevVladislav/proekt_MPU/wiki/Git-Structur-Диаграмма)
