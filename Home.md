@@ -2,7 +2,7 @@
 ***
 
  ##  О проекте 
-[Участники](https://github.com/MasloboevVladislav/proekt_MPU/wiki/Участники)
+## [Участники](https://github.com/MasloboevVladislav/proekt_MPU/wiki/Участники)
  
 ##  Задачи проекта 
 ***
