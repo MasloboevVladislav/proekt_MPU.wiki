@@ -1,7 +1,7 @@
 #  Практический проект по дисциплине «Технологии и методы программирования»
 ***
 
- ##  О проекте 
+ ## [О проекте](https://github.com/MasloboevVladislav/proekt_MPU/wiki/О-проекте)
 ## [Участники](https://github.com/MasloboevVladislav/proekt_MPU/wiki/Участники)
  
 ##  [Задачи проекта](https://github.com/MasloboevVladislav/proekt_MPU/wiki/Задачи-проекта) 
