@@ -9,7 +9,7 @@
 
  
 
-##  График работы 
+##  [График выполнения работ](https://github.com/MasloboevVladislav/proekt_MPU/wiki/График-выполнения-работ)
 ***
  
 ##  [Docker](https://github.com/MasloboevVladislav/proekt_MPU/wiki/Docker)
